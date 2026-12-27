@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>O-0000-O — Armenia Open World</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div id="game"></div>
+  <div id="loading" class="loading">
+    <div class="brand">O-0000-O</div>
+    <div>Building the Armenian roads…</div>
+  </div>
+
+  <div class="hud">
+    <div class="topline">
+      <div class="logo">O-0000-O <span>ARMENIA OPEN WORLD</span></div>
+      <div class="status"><i></i> LOCAL BUILD · MULTIPLAYER FOUNDATION</div>
+    </div>
+    <div class="left-panel panel">
+      <div class="eyebrow">CURRENT LOCATION</div>
+      <div id="location" class="location">Yerevan outskirts</div>
+      <div class="muted">Armenia · Open-world prototype</div>
+      <div class="rule"></div>
+      <div class="eyebrow">VEHICLE</div>
+      <div id="vehicleName" class="vehicle-name">Mercedes-Benz W211</div>
+      <div id="speed" class="speed">000 <small>KM/H</small></div>
+      <div class="muted">Prototype speedometer</div>
+    </div>
+    <div class="right-panel panel">
+      <div class="eyebrow">QUICK ACTIONS</div>
+      <button id="garageBtn">GARAGE / VEHICLES</button>
+      <button id="plateBtn">CUSTOM ARMENIAN PLATE</button>
+      <button id="mapBtn">DESTINATIONS</button>
+      <div class="rule"></div>
+      <div class="eyebrow">CONTROLS</div>
+      <div class="control-line"><b>W / ↑</b> Accelerate</div>
+      <div class="control-line"><b>S / ↓</b> Brake / reverse</div>
+      <div class="control-line"><b>A / ←</b> Steer left</div>
+      <div class="control-line"><b>D / →</b> Steer right</div>
+      <div class="control-line"><b>SPACE</b> Handbrake</div>
+      <div class="control-line"><b>C</b> Camera</div>
+    </div>
+    <div class="bottom-hud">
+      <div class="plate" id="plateDisplay"><span class="am">AM</span><strong>37 AB 123</strong></div>
+      <div class="bottom-note">WIP BUILD 0.1 · DRIVE THE TEST ROUTE</div>
+    </div>
+  </div>
+
+  <div id="modal" class="modal hidden">
+    <div class="dialog">
+      <button class="close" id="closeModal">×</button>
+      <div class="eyebrow" id="modalEyebrow">O-0000-O</div>
+      <h2 id="modalTitle">Garage</h2>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="touch-controls">
+    <div class="touch-steer">
+      <button data-key="ArrowLeft">◀</button><button data-key="ArrowRight">▶</button>
+    </div>
+    <div class="touch-pedals">
+      <button data-key="ArrowUp">▲</button><button data-key="ArrowDown">▼</button>
+    </div>
+  </div>
+
+  <script type="module" src="/game.js"></script>
+</body>
+</html>
