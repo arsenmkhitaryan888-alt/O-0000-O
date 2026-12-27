@@ -1,13 +1,15 @@
+
 <!doctype html>
-<html lang="en">
+<html lang="nl">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>O-0000-O — Armenia Open World</title>
-  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
   <div id="game"></div>
+
   <div id="loading" class="loading">
     <div class="brand">O-0000-O</div>
     <div>Building the Armenian roads…</div>
@@ -18,6 +20,7 @@
       <div class="logo">O-0000-O <span>ARMENIA OPEN WORLD</span></div>
       <div class="status"><i></i> LOCAL BUILD · MULTIPLAYER FOUNDATION</div>
     </div>
+
     <div class="left-panel panel">
       <div class="eyebrow">CURRENT LOCATION</div>
       <div id="location" class="location">Yerevan outskirts</div>
@@ -28,6 +31,7 @@
       <div id="speed" class="speed">000 <small>KM/H</small></div>
       <div class="muted">Prototype speedometer</div>
     </div>
+
     <div class="right-panel panel">
       <div class="eyebrow">QUICK ACTIONS</div>
       <button id="garageBtn">GARAGE / VEHICLES</button>
@@ -42,8 +46,12 @@
       <div class="control-line"><b>SPACE</b> Handbrake</div>
       <div class="control-line"><b>C</b> Camera</div>
     </div>
+
     <div class="bottom-hud">
-      <div class="plate" id="plateDisplay"><span class="am">AM</span><strong>37 AB 123</strong></div>
+      <div class="plate" id="plateDisplay">
+        <span class="am">AM</span>
+        <strong>37 AB 123</strong>
+      </div>
       <div class="bottom-note">WIP BUILD 0.1 · DRIVE THE TEST ROUTE</div>
     </div>
   </div>
@@ -59,13 +67,15 @@
 
   <div class="touch-controls">
     <div class="touch-steer">
-      <button data-key="ArrowLeft">◀</button><button data-key="ArrowRight">▶</button>
+      <button data-key="ArrowLeft">◀</button>
+      <button data-key="ArrowRight">▶</button>
     </div>
     <div class="touch-pedals">
-      <button data-key="ArrowUp">▲</button><button data-key="ArrowDown">▼</button>
+      <button data-key="ArrowUp">▲</button>
+      <button data-key="ArrowDown">▼</button>
     </div>
   </div>
 
-  <script type="module" src="/game.js"></script>
+  <script type="module" src="./game.js"></script>
 </body>
 </html>
